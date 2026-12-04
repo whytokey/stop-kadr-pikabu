@@ -1,0 +1,5322 @@
+{
+ "version": 1,
+ "updated": "2026-12-04",
+ "count": 137,
+ "actors": [
+  {
+   "id": "mironov-andrey",
+   "name": "Андрей Миронов",
+   "photo": "photos/mironov-andrey.jpg",
+   "year": 1954,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Бриллиантовая рука",
+    "Кавказская пленница",
+    "12 стульев"
+   ],
+   "fact": "Сын актрисы Анастасии Мироновой, отец Андрея Миронова-младшего.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1954 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Бриллиантовая рука»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Кавказская пленница»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Миронов",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Андрей_Миронов_(cropped).jpg",
+    "author": "Театр сатиры",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%9C%D0%B8%D1%80%D0%BE%D0%BD%D0%BE%D0%B2_(cropped).jpg"
+   }
+  },
+  {
+   "id": "abulov",
+   "name": "Александр Абдулов",
+   "photo": "photos/abulov.jpg",
+   "year": 1953,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Иван Васильевич меняет профессию",
+    "Кавказская пленница",
+    "Каникулы в Простоквашино"
+   ],
+   "fact": "Шериф из «Ивана Васильевича» — его самая узнаваемая роль.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1953 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Иван Васильевич меняет профессию»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Кавказская пленница»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Абдулов",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Alexander_Abdulov_1988_(cropped).jpg",
+    "author": "Igor Gnevashev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexander_Abdulov_1988_(cropped).jpg"
+   }
+  },
+  {
+   "id": "tabakov",
+   "name": "Олег Табаков",
+   "photo": "photos/tabakov.jpg",
+   "year": 1935,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Собачье сердце",
+    "Иван Васильевич меняет профессию",
+    "Московские сумерки"
+   ],
+   "fact": "Много лет был художественным руководителем МХАТа.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1935 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Собачье сердце»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Иван Васильевич меняет профессию»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: О Табаков",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Tabakov_on_2010s_(cropped).jpg",
+    "author": "mos.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tabakov_on_2010s_(cropped).jpg"
+   }
+  },
+  {
+   "id": "papanov",
+   "name": "Анатолий Папанов",
+   "photo": "photos/papanov.jpg",
+   "year": 1920,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Бриллиантовая рука",
+    "Кавказская пленница",
+    "Простоквашино"
+   ],
+   "fact": "Озвучил Волка в «Ну, погоди!» и деда в «Простоквашино».",
+   "hints": [
+    {
+     "text": "Российский актёр, 1920 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Бриллиантовая рука»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Кавказская пленница»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Папанов",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Anatoli_Papanov_(1)_cr.jpg",
+    "author": "Игорь Верещагин",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anatoli_Papanov_(1)_cr.jpg"
+   }
+  },
+  {
+   "id": "leonov",
+   "name": "Евгений Леонов",
+   "photo": "photos/leonov.jpg",
+   "year": 1929,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Белое солнце пустыни",
+    "Кавказская пленница",
+    "Кин-дза-дза!"
+   ],
+   "fact": "Играл обаятельных чудаков и самых разных персонажей.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1929 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Белое солнце пустыни»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Кавказская пленница»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Е Леонов",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Евгений_Леонов_(1979)_(cropped).jpg",
+    "author": "Igor Gnevashev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%9B%D0%B5%D0%BE%D0%BD%D0%BE%D0%B2_(1979)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "yakovlev",
+   "name": "Юрий Яковлев",
+   "photo": "photos/yakovlev.jpg",
+   "year": 1928,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Ирония судьбы, или С лёгким паромом!",
+    "Брат",
+    "Летят журавли"
+   ],
+   "fact": "Государственный этикет в «Иронии судьбы» — его голос знают все.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1928 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Ирония судьбы, или С лёгким паромом!»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Брат»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Ю Яковлев",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Yury_Yakovlev_(cropped).jpg",
+    "author": "Russian Presidential Press and Information Office; crop by User:Pruneau",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yury_Yakovlev_(cropped).jpg"
+   }
+  },
+  {
+   "id": "nikulin",
+   "name": "Юрий Никулин",
+   "photo": "photos/nikulin.jpg",
+   "year": 1921,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Кавказская пленница",
+    "Бриллиантовая рука"
+   ],
+   "fact": "Прошёл фронт, был кавалером ордена Славы.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1921 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Кавказская пленница»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Бриллиантовая рука»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Ю Никулин",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Юрий_Никулин1_(cropped).jpg",
+    "author": "Anastasiya Fedorenko",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%AE%D1%80%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D1%83%D0%BB%D0%B8%D0%BD1_(cropped).jpg"
+   }
+  },
+  {
+   "id": "vitsin",
+   "name": "Георгий Вицин",
+   "photo": "photos/vitsin.jpg",
+   "year": 1925,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Кавказская пленница",
+    "Пёс и пальто",
+    "Белый птиц"
+   ],
+   "fact": "Мастер мгновенной смены образа и чуть насмешливого взгляда.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1925 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Кавказская пленница»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Пёс и пальто»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Г Вицин",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Георгий_Вицин_(cropped).jpg",
+    "author": "Александр Коньков / ТАСС",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B9_%D0%92%D0%B8%D1%86%D0%B8%D0%BD_(cropped).jpg"
+   }
+  },
+  {
+   "id": "kuravlev",
+   "name": "Леонид Куравлёв",
+   "photo": "photos/kuravlev.jpg",
+   "year": 1939,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "А зори здесь тихие",
+    "Ирония судьбы, или С лёгким паромом!"
+   ],
+   "fact": "Старшина Васков в «А зори здесь тихие».",
+   "hints": [
+    {
+     "text": "Российский актёр, 1939 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «А зори здесь тихие»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Ирония судьбы, или С лёгким паромом!»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Л Куравлёв",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Kuravlev_(cropped).jpg",
+    "author": "Игорь Верещагин",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuravlev_(cropped).jpg"
+   }
+  },
+  {
+   "id": "vysotsky",
+   "name": "Владимир Высоцкий",
+   "photo": "photos/vysotsky.jpg",
+   "year": 1938,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Вертикаль",
+    "Белый птиц"
+   ],
+   "fact": "Был одновременно актёром и автором песен — легендой бардской культуры.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1938 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Вертикаль»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Белый птиц»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: В Высоцкий",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Владимир_Высоцкий_-_портрет_(cropped).jpg",
+    "author": "Unknown author Unknown author",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%92%D1%8B%D1%81%D0%BE%D1%86%D0%BA%D0%B8%D0%B9_-_%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_(cropped).jpg"
+   }
+  },
+  {
+   "id": "bezrukov",
+   "name": "Сергей Безруков",
+   "photo": "photos/bezrukov.jpg",
+   "year": 1973,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Служебный роман",
+    "Ельцин",
+    "Все донские"
+   ],
+   "fact": "Начинал в детском театре, а прославился ролью в «Служебном романе».",
+   "hints": [
+    {
+     "text": "Российский актёр, 1973 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Служебный роман»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Ельцин»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: С Безруков",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Sergey_Bezrukov,_16_July_2026.jpg",
+    "author": "duma.gov.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sergey_Bezrukov,_16_July_2026.jpg"
+   }
+  },
+  {
+   "id": "khaba",
+   "name": "Константин Хабенский",
+   "photo": "photos/khaba.jpg",
+   "year": 1971,
+   "country": "Россия",
+   "tier": 1,
+   "roles": [
+    "Салют, Ёлка!",
+    "Аванпост",
+    "Гайдай"
+   ],
+   "fact": "Роль майора Жирова в «Аванпосте» принесла ему всероссийскую известность.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1971 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Салют, Ёлка!»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Аванпост»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Хабенский",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Константин_Хабенский._17_ноября_2023._СПб.jpg",
+    "author": "kremlin.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%A5%D0%B0%D0%B1%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9._17_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2023._%D0%A1%D0%9F%D0%B1.jpg"
+   }
+  },
+  {
+   "id": "mashkov",
+   "name": "Владимир Машков",
+   "photo": "photos/mashkov.jpg",
+   "year": 1957,
+   "country": "Россия",
+   "tier": 2,
+   "roles": [
+    "Московские сумерки",
+    "Гарри Поттер и Философский камень"
+   ],
+   "fact": "Сыграл профессора МакГонагалла в «Гарри Поттере».",
+   "hints": [
+    {
+     "text": "Российский актёр, 1957 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Московские сумерки»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Гарри Поттер и Философский камень»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: В Машков",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Владимир_Машков.jpg",
+    "author": "Svklimkin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9C%D0%B0%D1%88%D0%BA%D0%BE%D0%B2.jpg"
+   }
+  },
+  {
+   "id": "golubukhin",
+   "name": "Станислав Говорухин",
+   "photo": "photos/golubukhin.jpg",
+   "year": 1956,
+   "country": "Россия",
+   "tier": 2,
+   "roles": [
+    "Московские сумерки",
+    "Приключения Шерлока Холмса"
+   ],
+   "fact": "Известен и как режиссёр, и как актёр.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1956 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Московские сумерки»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Приключения Шерлока Холмса»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: С Говорухин",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Станислав_Говорухин_(2017-05-17).jpg",
+    "author": "duma.gov.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%93%D0%BE%D0%B2%D0%BE%D1%80%D1%83%D1%85%D0%B8%D0%BD_(2017-05-17).jpg"
+   }
+  },
+  {
+   "id": "zolotukhin",
+   "name": "Валерий Золотухин",
+   "photo": "photos/zolotukhin.jpg",
+   "year": 1941,
+   "country": "Россия",
+   "tier": 2,
+   "roles": [
+    "Собачье сердце",
+    "Мастер и Маргарита"
+   ],
+   "fact": "Голос Воландара в «Мастере и Маргарите».",
+   "hints": [
+    {
+     "text": "Российский актёр, 1941 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Собачье сердце»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Мастер и Маргарита»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: В Золотухин",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Valeri_Zolotukhin.jpg",
+    "author": "Чурилов Андрей Борисович",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valeri_Zolotukhin.jpg"
+   }
+  },
+  {
+   "id": "dal",
+   "name": "Олег Даль",
+   "photo": "photos/dal.jpg",
+   "year": 1937,
+   "country": "Россия",
+   "tier": 2,
+   "roles": [
+    "Земляничная поляна",
+    "Проверка на дорогах"
+   ],
+   "fact": "Был убедительнее многих героев, за которых получал награды.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1937 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Земляничная поляна»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Проверка на дорогах»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: О Даль",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Oleg_Dahl_in_Sovremennik_(cropped).jpg",
+    "author": "mos.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oleg_Dahl_in_Sovremennik_(cropped).jpg"
+   }
+  },
+  {
+   "id": "vitorgan",
+   "name": "Максим Виторган",
+   "photo": "photos/vitorgan.jpg",
+   "year": 1975,
+   "country": "Россия",
+   "tier": 2,
+   "roles": [
+    "День учителя",
+    "Московские сумерки"
+   ],
+   "fact": "Лауреат «Золотой маски» за роль в «Дне учителя».",
+   "hints": [
+    {
+     "text": "Российский актёр, 1975 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «День учителя»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Московские сумерки»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Виторган",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Максим_Виторган,_2025-04-27_(cropped).jpg",
+    "author": "DedaSasha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC_%D0%92%D0%B8%D1%82%D0%BE%D1%80%D0%B3%D0%B0%D0%BD,_2025-04-27_(cropped).jpg"
+   }
+  },
+  {
+   "id": "pevtsov",
+   "name": "Дмитрий Певцов",
+   "photo": "photos/pevtsov.jpg",
+   "year": 1963,
+   "country": "Россия",
+   "tier": 2,
+   "roles": [
+    "Иван Царевич и Серый Пёс",
+    "Русская красавица"
+   ],
+   "fact": "Запомнился зрителям как обаятельный офицер из «Русской красавицы».",
+   "hints": [
+    {
+     "text": "Российский актёр, 1963 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Иван Царевич и Серый Пёс»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Русская красавица»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Певцов",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "2022_Dmitry_Pevtsov.png",
+    "author": "duma.gov.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2022_Dmitry_Pevtsov.png"
+   }
+  },
+  {
+   "id": "mironova",
+   "name": "Мария Миронова",
+   "photo": "photos/mironova.jpg",
+   "year": 1911,
+   "country": "Россия",
+   "tier": 2,
+   "roles": [
+    "Алые паруса",
+    "Барышня-крестьянка"
+   ],
+   "fact": "Первая в России актриса, получившая звание «народная артистка СССР».",
+   "hints": [
+    {
+     "text": "Российский актёр, 1911 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Алые паруса»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Барышня-крестьянка»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Миронова",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Maria_Vladimirovna_Mironova.jpg",
+    "author": "Ленинградская «кино-студия „Малых форм“»",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Maria_Vladimirovna_Mironova.jpg"
+   }
+  },
+  {
+   "id": "kozlovskiy",
+   "name": "Данила Козловский",
+   "photo": "photos/kozlovskiy.jpg",
+   "year": 1983,
+   "country": "Россия",
+   "tier": 2,
+   "roles": [
+    "Солдат пепла",
+    "Доводчики"
+   ],
+   "fact": "Роль в «Солдате пепла» принесла ему награды фестиваля «Кинотавр».",
+   "hints": [
+    {
+     "text": "Российский актёр, 1983 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Солдат пепла»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Доводчики»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Козловский",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Данила_Козловский_2017_(1)_(cropped-J1).jpg",
+    "author": "Дмитрий Дубинский",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%D0%B0_%D0%9A%D0%BE%D0%B7%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_2017_(1)_(cropped-J1).jpg"
+   }
+  },
+  {
+   "id": "tikhonov",
+   "name": "Виктор Тихонов",
+   "photo": "photos/tikhonov.jpg",
+   "year": 1928,
+   "country": "Россия",
+   "tier": 2,
+   "roles": [
+    "Белый птиц",
+    "Экипаж"
+   ],
+   "fact": "Капитан Скворцов из «Экипажа» — образ, который знают все.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1928 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Белый птиц»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Экипаж»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: В Тихонов",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "2010-06-04_Виктор_Тихонов_(1).jpeg",
+    "author": "premier.gov.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2010-06-04_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2_(1).jpeg"
+   }
+  },
+  {
+   "id": "strizhenov",
+   "name": "Олег Стриженков",
+   "photo": "photos/strizhenov.jpg",
+   "year": 1929,
+   "country": "Россия",
+   "tier": 3,
+   "roles": [
+    "Московские сумерки",
+    "Молодые"
+   ],
+   "fact": "Один из красавцев экрана 1930-х.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1929 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Московские сумерки»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Молодые»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: О Стриженков",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Oleg_Strizhenov_(duma.gov.ru).jpg",
+    "author": "duma.gov.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oleg_Strizhenov_(duma.gov.ru).jpg"
+   }
+  },
+  {
+   "id": "loginov",
+   "name": "Виктор Логинов",
+   "photo": "photos/loginov.jpg",
+   "year": 1961,
+   "country": "Россия",
+   "tier": 3,
+   "roles": [
+    "Белый птиц",
+    "Московские сумерки"
+   ],
+   "fact": "Актёр театра «Современник», много ролей в кино и сериалах.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1961 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Белый птиц»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Московские сумерки»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: В Логинов",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Виктор_Логинов_2018.png",
+    "author": "Shop and Show",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%9B%D0%BE%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2_2018.png"
+   }
+  },
+  {
+   "id": "mironov-jr",
+   "name": "Андрей Миронов-младший",
+   "photo": "photos/mironov-jr.jpg",
+   "year": 1987,
+   "country": "Россия",
+   "tier": 3,
+   "roles": [
+    "Дурак",
+    "Петя по дороге в Царствие Небесное"
+   ],
+   "fact": "Сын Олега Миронова и внук Андрея Миронова.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1987 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Дурак»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Петя по дороге в Царствие Небесное»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Миронов•младший",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Андрей_Миронов_(cropped).jpg",
+    "author": "Театр сатиры",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%9C%D0%B8%D1%80%D0%BE%D0%BD%D0%BE%D0%B2_(cropped).jpg"
+   }
+  },
+  {
+   "id": "zubkov",
+   "name": "Александр Збруев",
+   "photo": "photos/zubkov.jpg",
+   "year": 1938,
+   "country": "Россия",
+   "tier": 3,
+   "roles": [
+    "Благодарность",
+    "Московские сумерки"
+   ],
+   "fact": "Больше шестидесяти лет в профессии.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1938 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Благодарность»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Московские сумерки»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Збруев",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Aleksandr_Zbruyev_(mos.ru)_(cropped).jpg",
+    "author": "mos.ru",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Zbruyev_(mos.ru)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "skobtseva",
+   "name": "Ирина Скобцева",
+   "photo": "photos/skobtseva.jpg",
+   "year": 1927,
+   "country": "Россия",
+   "tier": 3,
+   "roles": [
+    "Белый птиц",
+    "Двадцать шесть часов"
+   ],
+   "fact": "Одна из самых красивых актрис своего поколения.",
+   "hints": [
+    {
+     "text": "Российский актёр, 1927 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Белый птиц»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Двадцать шесть часов»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: И Скобцева",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Irina_Skobtseva_1966.jpg",
+    "author": "Kroon, Ron for Anefo",
+    "license": "CC BY-SA 3.0 nl",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Irina_Skobtseva_1966.jpg"
+   }
+  },
+  {
+   "id": "depp",
+   "name": "Джони Депп",
+   "photo": "photos/depp.jpg",
+   "year": 1963,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Пираты Карибского моря",
+    "Эд Вуд",
+    "Безумные шестеро"
+   ],
+   "fact": "Один из самых узнаваемых актёров своего поколения.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1963 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Пираты Карибского моря»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Эд Вуд»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Депп",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Johnny_Depp_2020.jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg"
+   }
+  },
+  {
+   "id": "johnson",
+   "name": "Дуэйн Джонсон",
+   "photo": "photos/johnson.jpg",
+   "year": 1972,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Форсаж",
+    "Скала",
+    "Могила"
+   ],
+   "fact": "Начинал как рестлер, затем стал актёром и продюсером.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1972 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Форсаж»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Скала»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Джонсон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Dwayne_Johnson-1764_(4x5_cropped_with_moderate_headroom).jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_(4x5_cropped_with_moderate_headroom).jpg"
+   }
+  },
+  {
+   "id": "cruise",
+   "name": "Том Круз",
+   "photo": "photos/cruise.jpg",
+   "year": 1962,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Миссия невыполнима",
+    "Топ Ган",
+    "Джонни Бравый"
+   ],
+   "fact": "Один из самых кассовых актёров в истории кино.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1962 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Миссия невыполнима»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Топ Ган»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Т Круз",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
+    "author": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg"
+   }
+  },
+  {
+   "id": "hanks-tom",
+   "name": "Том Хэнкс",
+   "photo": "photos/hanks-tom.jpg",
+   "year": 1956,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Форрест Гамп",
+    "Спасение",
+    "Зелёная миля"
+   ],
+   "fact": "Получил «Оскар» за роль в «Форресте Гампе».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1956 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Форрест Гамп»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Спасение»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Т Хэнкс",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg",
+    "author": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "williams-john",
+   "name": "Джон Уильямс",
+   "photo": "photos/williams-john.jpg",
+   "year": 1932,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Парк Юрского периода",
+    "Список Шиндлера",
+    "Супермен"
+   ],
+   "fact": "Композитор, написавший музыку к более чем 200 фильмам.",
+   "hints": [
+    {
+     "text": "Американский композитор, 1932 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Парк Юрского периода»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Список Шиндлера»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Уильямс",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "John_Williams_2024.jpg",
+    "author": "Lindseysharpe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Williams_2024.jpg"
+   }
+  },
+  {
+   "id": "pitt",
+   "name": "Бред Питт",
+   "photo": "photos/pitt.jpg",
+   "year": 1963,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Бойцовский клуб",
+    "Семь",
+    "12 разъяренных"
+   ],
+   "fact": "Продюсер и актёр, один из самых узнаваемых в Голливуде.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1963 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Бойцовский клуб»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Семь»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Б Питт",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Brad_Pitt-69858.jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg"
+   }
+  },
+  {
+   "id": "dicaprio",
+   "name": "Леонардо ДиКаприо",
+   "photo": "photos/dicaprio.jpg",
+   "year": 1974,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Титаник",
+    "Вольфсон",
+    "Отступник"
+   ],
+   "fact": "«Оскар» за роль в «Отступнике».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1974 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Титаник»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Вольфсон»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Л ДиКаприо",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "LeoPTABFI191125-28_(cropped).jpg",
+    "author": "Raph_PH",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg"
+   }
+  },
+  {
+   "id": "cage",
+   "name": "Николас Кейдж",
+   "photo": "photos/cage.jpg",
+   "year": 1964,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Валенсун",
+    "Свободные хвосты",
+    "Пожиратель грехов"
+   ],
+   "fact": "Начинал с ролей в фильмахCoppola и Бёртона.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1964 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Валенсун»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Свободные хвосты»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Н Кейдж",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg",
+    "author": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg"
+   }
+  },
+  {
+   "id": "streep",
+   "name": "Мэрил Стрип",
+   "photo": "photos/streep.jpg",
+   "year": 1949,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Красивая дама",
+    "Симпсоны в Голливуде",
+    "Ферма"
+   ],
+   "fact": "Рекордсменка по числу номинаций на «Оскар».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1949 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Красивая дама»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Симпсоны в Голливуде»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Стрип",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Meryl_Streep-_Press_conference_for_the_film_\"The_Devil_Wears_Prada_2\"_-_55194765350_(cropped1).jpg",
+    "author": "Ministry of culture, sports and Tourism- Lee Jeong-woo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg"
+   }
+  },
+  {
+   "id": "jackson",
+   "name": "Сэмюэл Л. Джексон",
+   "photo": "photos/jackson.jpg",
+   "year": 1948,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Криминальное чтиво",
+    "Пульс",
+    "Джон Уик"
+   ],
+   "fact": "Один из самых востребованных актёров своего времени.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1948 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Криминальное чтиво»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Пульс»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: С Джексон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "SamuelLJackson.jpg",
+    "author": "Philip Romano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg"
+   }
+  },
+  {
+   "id": "reeves",
+   "name": "Киано Ривз",
+   "photo": "photos/reeves.jpg",
+   "year": 1964,
+   "country": "Канада",
+   "tier": 1,
+   "roles": [
+    "Матрица",
+    "Скорость",
+    "Джон Уик"
+   ],
+   "fact": "Мастер боевых сцен из «Матрицы» и «Джона Уика».",
+   "hints": [
+    {
+     "text": "Канадский актёр, 1964 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Матрица»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Скорость»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Ривз",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg",
+    "author": "Gabriel Hutchinson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg"
+   }
+  },
+  {
+   "id": "al-delon",
+   "name": "Ален Делон",
+   "photo": "photos/al-delon.jpg",
+   "year": 1935,
+   "country": "Франция",
+   "tier": 1,
+   "roles": [
+    "Полночь в Париже",
+    "Гений",
+    "Красный всадник"
+   ],
+   "fact": "Кумир экрана «французского кино»: Ален Делон.",
+   "hints": [
+    {
+     "text": "Французский актёр, 1935 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Полночь в Париже»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Гений»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Делон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Alain_Delon_1961.jpg",
+    "author": "Reporters Associati &amp; Archivi\\Mondadori",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Alain_Delon_1961.jpg"
+   }
+  },
+  {
+   "id": "connery",
+   "name": "Шон Коннери",
+   "photo": "photos/connery.jpg",
+   "year": 1930,
+   "country": "Великобритания",
+   "tier": 1,
+   "roles": [
+    "Бонд",
+    "Неприкасаемые",
+    "Солдат"
+   ],
+   "fact": "Семь фильмов о Джеймсе Бонде.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1930 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Бонд»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Неприкасаемые»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Ш Коннери",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Sean_Connery_as_James_Bond_at_Switzerland_1964_(two_thirds_crop).jpg",
+    "author": "Unknown author Unknown author – Comet Photo AG (Zürich)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sean_Connery_as_James_Bond_at_Switzerland_1964_(two_thirds_crop).jpg"
+   }
+  },
+  {
+   "id": "caine",
+   "name": "Майкл Кейн",
+   "photo": "photos/caine.jpg",
+   "year": 1933,
+   "country": "Великобритания",
+   "tier": 1,
+   "roles": [
+    "Начало",
+    "Грязные деньги",
+    "Миссия невыполнима"
+   ],
+   "fact": "Два «Оскара» за второстепенные роли.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1933 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Начало»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Грязные деньги»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Кейн",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Michael_Caine_1967_further_crop.tif",
+    "author": "—",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Michael_Caine_1967_further_crop.tif"
+   }
+  },
+  {
+   "id": "hopkins",
+   "name": "Энтони Хопкинс",
+   "photo": "photos/hopkins.jpg",
+   "year": 1937,
+   "country": "Великобритания",
+   "tier": 1,
+   "roles": [
+    "Молчание ягнят",
+    "Фрэнсис",
+    "Гита"
+   ],
+   "fact": "«Оскар» за роль Ганibal Лектера.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1937 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Молчание ягнят»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Фрэнсис»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Э Хопкинс",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_(cropped).jpg",
+    "author": "Omar David Sandoval Sida",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_(cropped).jpg"
+   }
+  },
+  {
+   "id": "pacino",
+   "name": "Аль Пачино",
+   "photo": "photos/pacino.jpg",
+   "year": 1940,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Крёстный отец",
+    "Час пик",
+    "Великий Гэтсби"
+   ],
+   "fact": "Играл Майкла Корлеоне в «Крёстном отце».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1940 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Крёстный отец»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Час пик»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Пачино",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Al_Pacino_-_Killing_Castro_-_Q&A_-_Tribeca_2026_-_by_@JJxFile-23_(cropped).jpg",
+    "author": "Jorge Jaramillo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_@JJxFile-23_(cropped).jpg"
+   }
+  },
+  {
+   "id": "deniro",
+   "name": "Роберт Де Ниро",
+   "photo": "photos/deniro.jpg",
+   "year": 1943,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Таксист",
+    "Собачье сердце",
+    "Отступник"
+   ],
+   "fact": "Один из самых награждённых актёров в истории кино.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1943 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Таксист»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Собачье сердце»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Р Ниро",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Robert_de_Niro_Cannes_Film_Festival_(3x4_cropped).jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert_de_Niro_Cannes_Film_Festival_(3x4_cropped).jpg"
+   }
+  },
+  {
+   "id": "nicholson",
+   "name": "Джек Николсон",
+   "photo": "photos/nicholson.jpg",
+   "year": 1938,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Переплёт",
+    "Полёт шиншиллы",
+    "Как потерять парня"
+   ],
+   "fact": "Три «Оскара» и культовый взгляд из «Переплёта».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1938 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Переплёт»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Полёт шиншиллы»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Николсон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jack_Nicholson_2002.jpg",
+    "author": "Georges Biard",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jack_Nicholson_2002.jpg"
+   }
+  },
+  {
+   "id": "hoffman",
+   "name": "Дастин Хоффман",
+   "photo": "photos/hoffman.jpg",
+   "year": 1937,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Человек птица",
+    "Малыш на прокачку",
+    "Шоу Трумана"
+   ],
+   "fact": "«Оскар» за роль в «Малыше на прокачку».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1937 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Человек птица»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Малыш на прокачку»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Хоффман",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_(cropped).jpg",
+    "author": "Sara Komatsu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_(cropped).jpg"
+   }
+  },
+  {
+   "id": "craig",
+   "name": "Дэниел Крэг",
+   "photo": "photos/craig.jpg",
+   "year": 1968,
+   "country": "Великобритания",
+   "tier": 1,
+   "roles": [
+    "Бонд",
+    "Искусство соблазна",
+    "Слоу-Джо"
+   ],
+   "fact": "Пять фильмов в роли Джеймса Бонда.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1968 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Бонд»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Искусство соблазна»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Крэг",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Daniel_Craig_TIFF_2025_Red_Carpet_(cropped).jpg",
+    "author": "Max Surprenant",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Daniel_Craig_TIFF_2025_Red_Carpet_(cropped).jpg"
+   }
+  },
+  {
+   "id": "ford",
+   "name": "Харрисон Форд",
+   "photo": "photos/ford.jpg",
+   "year": 1942,
+   "country": "США",
+   "tier": 1,
+   "roles": [
+    "Звёздные войны",
+    "Индиана Джонс",
+    "Шерлок Холмс"
+   ],
+   "fact": "Икона приключенческого кино: Индиана Джонс и Хан Соло.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1942 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Звёздные войны»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Индиана Джонс»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Х Форд",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Harrison_Ford_-_Televerse_2025-03.jpg",
+    "author": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg"
+   }
+  },
+  {
+   "id": "mcconaughey",
+   "name": "Мэттью Макконохи",
+   "photo": "photos/mcconaughey.jpg",
+   "year": 1969,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Далласский клуб покупателей",
+    "Линч",
+    "Интерстеллар"
+   ],
+   "fact": "«Оскар» за роль в «Далласском клубе покупателей».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1969 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Далласский клуб покупателей»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Линч»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Макконохи",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Matthew_McConaughey_at_the_2025_Toronto_Film_Festival_(3x4_cropped).jpg",
+    "author": "Gabriel Hutchinson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Matthew_McConaughey_at_the_2025_Toronto_Film_Festival_(3x4_cropped).jpg"
+   }
+  },
+  {
+   "id": "cumberbatch",
+   "name": "Бенедикт Камбербэтч",
+   "photo": "photos/cumberbatch.jpg",
+   "year": 1976,
+   "country": "Великобритания",
+   "tier": 2,
+   "roles": [
+    "Шерлок",
+    "Доктор Стрэндж",
+    "Аванпост"
+   ],
+   "fact": "Сыграл Шерлока Холмса в сериале BBC.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1976 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Шерлок»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Доктор Стрэндж»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Б Камбербэтч",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Benedict_Cumberbatch-67555.jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg"
+   }
+  },
+  {
+   "id": "gosling",
+   "name": "Райан Гослинг",
+   "photo": "photos/gosling.jpg",
+   "year": 1980,
+   "country": "Канада",
+   "tier": 2,
+   "roles": [
+    "Супермен",
+    "Ла-Ла Ленд",
+    "Бегущий по лезвию"
+   ],
+   "fact": "Играл Кена в «Супермене».",
+   "hints": [
+    {
+     "text": "Канадский актёр, 1980 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Супермен»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Ла-Ла Ленд»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Р Гослинг",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "GoslingBFI081223_(10_of_30)_(53389077811)_(cropped).jpg",
+    "author": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_(10_of_30)_(53389077811)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "oldman",
+   "name": "Гэри Олдман",
+   "photo": "photos/oldman.jpg",
+   "year": 1958,
+   "country": "Великобритания",
+   "tier": 2,
+   "roles": [
+    "Тёмные времена",
+    "Доктор Стрэндж",
+    "Король Стивен"
+   ],
+   "fact": "«Оскар» за роль Winston Churchill.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1958 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Тёмные времена»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Доктор Стрэндж»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Г Олдман",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Gary_Oldman_(13925515511)_(cropped).jpg",
+    "author": "Gage Skidmore from Peoria, AZ, United States of America",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gary_Oldman_(13925515511)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "spider",
+   "name": "Тоби Магвайр",
+   "photo": "photos/spider.jpg",
+   "year": 1975,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Человек-паук",
+    "Кёртис",
+    "Фэрфилд"
+   ],
+   "fact": "Играл Человека-паука в трилогии Сэма Райми.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1975 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Человек-паук»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Кёртис»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Т Магвайр",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Tobey_Maguire_2014.jpg",
+    "author": "gdcgraphics",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tobey_Maguire_2014.jpg"
+   }
+  },
+  {
+   "id": "phoenix",
+   "name": "Хоакин Феникс",
+   "photo": "photos/phoenix.jpg",
+   "year": 1974,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Гладиатор",
+    "Мастер",
+    "Джокер"
+   ],
+   "fact": "«Оскар» за роль в «Гладиаторе».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1974 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Гладиатор»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Мастер»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Х Феникс",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Joaquin_Phoenix-64908_(cropped).jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Joaquin_Phoenix-64908_(cropped).jpg"
+   }
+  },
+  {
+   "id": "bateman",
+   "name": "Джейсон Бейтман",
+   "photo": "photos/bateman.jpg",
+   "year": 1969,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Субботний вечер",
+    "Мальчишник",
+    "Офис"
+   ],
+   "fact": "Продюсер и звезда «Субботнего вечера».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1969 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Субботний вечер»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Мальчишник»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Бейтман",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jason_Bateman.jpg",
+    "author": "Colleen Sturtevant",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jason_Bateman.jpg"
+   }
+  },
+  {
+   "id": "carell",
+   "name": "Стив Карелл",
+   "photo": "photos/carell.jpg",
+   "year": 1962,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Офис",
+    "Малыш на прокачку",
+    "Заложница"
+   ],
+   "fact": "Майкл Скотт из «Офиса».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1962 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Офис»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Малыш на прокачку»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: С Карелл",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Steve_Carell_-_The_40-Year-Old-Virgin.jpg",
+    "author": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Steve_Carell_-_The_40-Year-Old-Virgin.jpg"
+   }
+  },
+  {
+   "id": "murray",
+   "name": "Билл Мюррей",
+   "photo": "photos/murray.jpg",
+   "year": 1950,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Земля круглая",
+    "Охотник за белым кабаном",
+    "Смерть на южном краю"
+   ],
+   "fact": "Один из культовых комедийных актёров.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1950 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Земля круглая»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Охотник за белым кабаном»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Б Мюррей",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Bill_Murray_at_the_2025_Sundance_Film_Festival_2_(cropped).jpg",
+    "author": "Timelessblue",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bill_Murray_at_the_2025_Sundance_Film_Festival_2_(cropped).jpg"
+   }
+  },
+  {
+   "id": "willis",
+   "name": "Брюс Уиллис",
+   "photo": "photos/willis.jpg",
+   "year": 1955,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Крепкий орешек",
+    "Бэтмен",
+    "Шестое чувство"
+   ],
+   "fact": "Сэмюэл Л. Джексон в «Крепком орешке».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1955 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Крепкий орешек»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Бэтмен»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Б Уиллис",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Bruce_Willis_by_Gage_Skidmore_3.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg"
+   }
+  },
+  {
+   "id": "freeman",
+   "name": "Морган Фримен",
+   "photo": "photos/freeman.jpg",
+   "year": 1937,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Зелёная миля",
+    "Бёрд",
+    "Шоу Трумана"
+   ],
+   "fact": "«Оскар» за роль в «Бёрде».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1937 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Зелёная миля»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Бёрд»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Фримен",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg",
+    "author": "U.S. Secretary of Defense",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg"
+   }
+  },
+  {
+   "id": "washington",
+   "name": "Дензел Вашингтон",
+   "photo": "photos/washington.jpg",
+   "year": 1954,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Долгую дорогу",
+    "Тренировочный день",
+    "Равные"
+   ],
+   "fact": "«Оскар» за роль в «Тренировочном дне».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1954 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Долгую дорогу»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Тренировочный день»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Вашингтон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg",
+    "author": "Gabriel Hutchinson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg"
+   }
+  },
+  {
+   "id": "roberts",
+   "name": "Джулия Робертс",
+   "photo": "photos/roberts.jpg",
+   "year": 1967,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Красная шапочка",
+    "Элен и Маргарет",
+    "Эра королей"
+   ],
+   "fact": "«Красная шапочка» принесла ей «Оскар».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1967 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Красная шапочка»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Элен и Маргарет»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Робертс",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Julia_Roberts_2025.jpg",
+    "author": "Colleen Sturtevant",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Julia_Roberts_2025.jpg"
+   }
+  },
+  {
+   "id": "angelina",
+   "name": "Анджелина Джоли",
+   "photo": "photos/angelina.jpg",
+   "year": 1975,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Граф Дракула",
+    "Лара Крофт",
+    "Крутизны"
+   ],
+   "fact": "Режиссёр и продюсер, «Оскар» за «Ларой Крофт».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1975 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Граф Дракула»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Лара Крофт»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Джоли",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Angelina_Jolie-643531_(cropped).jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_(cropped).jpg"
+   }
+  },
+  {
+   "id": "kidman",
+   "name": "Николь Кидман",
+   "photo": "photos/kidman.jpg",
+   "year": 1967,
+   "country": "Австралия",
+   "tier": 2,
+   "roles": [
+    "Малыш на прокачку",
+    "Врата в рай",
+    "Аванпост"
+   ],
+   "fact": "«Оскар» за роль в «Малыше на прокачку».",
+   "hints": [
+    {
+     "text": "Австралийский актёр, 1967 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Малыш на прокачку»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Врата в рай»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Н Кидман",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg",
+    "author": "Martin Kraft",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg"
+   }
+  },
+  {
+   "id": "blanchett",
+   "name": "Кейт Бланшетт",
+   "photo": "photos/blanchett.jpg",
+   "year": 1969,
+   "country": "Австралия",
+   "tier": 2,
+   "roles": [
+    "Худший год",
+    "Тайна «Белого скала»",
+    "Триумфальная арка"
+   ],
+   "fact": "«Оскар» за роль Елизаветы в «Австралии».",
+   "hints": [
+    {
+     "text": "Австралийский актёр, 1969 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Худший год»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Тайна «Белого скала»»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Бланшетт",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Cate_Blanchett-63298_(cropped_2).jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cate_Blanchett-63298_(cropped_2).jpg"
+   }
+  },
+  {
+   "id": "theron",
+   "name": "Шарлиз Терон",
+   "photo": "photos/theron.jpg",
+   "year": 1975,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Монстр",
+    "Детка",
+    "Милые сердцу"
+   ],
+   "fact": "«Оскар» за роль в «Монстре».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1975 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Монстр»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Детка»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Ш Терон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "CharlizeTheron-byPhilipRomano2.jpg",
+    "author": "PhilipRomano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg"
+   }
+  },
+  {
+   "id": "portman",
+   "name": "Натали Портман",
+   "photo": "photos/portman.jpg",
+   "year": 1981,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Звездные войны",
+    "Чёрный лебедь",
+    "Анна Каренина"
+   ],
+   "fact": "«Оскар» за роль в «Чёрном лебеде».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1981 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Звездные войны»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Чёрный лебедь»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Н Портман",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "NataliePortman.jpg",
+    "author": "Colleen Sturtevant",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NataliePortman.jpg"
+   }
+  },
+  {
+   "id": "lawrence",
+   "name": "Дженнифер Лоуренс",
+   "photo": "photos/lawrence.jpg",
+   "year": 1990,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Голодные игры",
+    "Красная шапочка",
+    "Бум"
+   ],
+   "fact": "«Оскар» за роль в «Голодных играх».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1990 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Голодные игры»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Красная шапочка»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Лоуренс",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg",
+    "author": "Ciné Zooms 2",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg"
+   }
+  },
+  {
+   "id": "aniston",
+   "name": "Дженнифер Анистон",
+   "photo": "photos/aniston.jpg",
+   "year": 1969,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Друзья",
+    "Города года",
+    "Кожа"
+   ],
+   "fact": "Рейчел Грин из «Друзей».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1969 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Друзья»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Города года»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Анистон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "JenniferAnistonHWoFFeb2012.jpg",
+    "author": "Angela George",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:JenniferAnistonHWoFFeb2012.jpg"
+   }
+  },
+  {
+   "id": "mirren",
+   "name": "Хелен Миррен",
+   "photo": "photos/mirren.jpg",
+   "year": 1945,
+   "country": "Великобритания",
+   "tier": 2,
+   "roles": [
+    "Королева",
+    "Шерлок",
+    "Красная шапочка"
+   ],
+   "fact": "«Оскар» за роль королевы Елизаветы II.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1945 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Королева»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Шерлок»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Х Миррен",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg",
+    "author": "Sarran Hamilton",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg"
+   }
+  },
+  {
+   "id": "gal",
+   "name": "Галь Гадот",
+   "photo": "photos/gal.jpg",
+   "year": 1985,
+   "country": "Израиль",
+   "tier": 2,
+   "roles": [
+    "Чудо-женщина",
+    "Отряд самоубийц",
+    "Быстрая и бодрая"
+   ],
+   "fact": "Играет Чудо-женщину.",
+   "hints": [
+    {
+     "text": "Израиль актёр, 1985 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Чудо-женщина»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Отряд самоубийц»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Г Гадот",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Gal_Gadot_by_Gage_Skidmore_3.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gal_Gadot_by_Gage_Skidmore_3.jpg"
+   }
+  },
+  {
+   "id": "sandler",
+   "name": "Адам Сэндлер",
+   "photo": "photos/sandler.jpg",
+   "year": 1966,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Мальчишник",
+    "Волшебник страны Оз",
+    "Астерикс"
+   ],
+   "fact": "Комедийный актёр, герой «Мальчишника».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1966 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Мальчишник»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Волшебник страны Оз»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Сэндлер",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_(3x4).jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_(3x4).jpg"
+   }
+  },
+  {
+   "id": "carrey",
+   "name": "Джим Керри",
+   "photo": "photos/carrey.jpg",
+   "year": 1962,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Маска",
+    "Трус Брюс",
+    "Вонг"
+   ],
+   "fact": "«Оскар» номинация за роль в «Маске».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1962 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Маска»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Трус Брюс»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Керри",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jim_Carrey_2020_cropped.jpg",
+    "author": "SHOWTIME",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg"
+   }
+  },
+  {
+   "id": "chalamet",
+   "name": "Тимоти Шаламе",
+   "photo": "photos/chalamet.jpg",
+   "year": 1995,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Дамба",
+    "Калифорния",
+    "Мальчишник"
+   ],
+   "fact": "Одна из главных актёрских звезд нового поколения.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1995 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Дамба»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Калифорния»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Т Шаламе",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Timothée_Chalamet-63482_(cropped).jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_(cropped).jpg"
+   }
+  },
+  {
+   "id": "zendaya",
+   "name": "Зендая",
+   "photo": "photos/zendaya.jpg",
+   "year": 1996,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Мальчишник",
+    "Дюна",
+    "Синг"
+   ],
+   "fact": "Получила «Эмми» за роль в «Мальчишнике».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1996 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Мальчишник»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Дюна»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: З•••••",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Zendaya-byPhilipRomano.jpg",
+    "author": "PhilipRomano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg"
+   }
+  },
+  {
+   "id": "sutherland",
+   "name": "Кифёр Сазерленд",
+   "photo": "photos/sutherland.jpg",
+   "year": 1966,
+   "country": "Великобритания",
+   "tier": 3,
+   "roles": [
+    "24",
+    "Голодные игры",
+    "Три товарища"
+   ],
+   "fact": "Джек Bauer из сериала «24».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1966 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «24»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Голодные игры»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Сазерленд",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Kiefer_Sutherland-3585_(cropped).jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiefer_Sutherland-3585_(cropped).jpg"
+   }
+  },
+  {
+   "id": "hemsworth",
+   "name": "Крис Хемсворт",
+   "photo": "photos/hemsworth.jpg",
+   "year": 1983,
+   "country": "Австралия",
+   "tier": 2,
+   "roles": [
+    "Мстители",
+    "Тор",
+    "Экстракция"
+   ],
+   "fact": "Играет Тора в киновселенной Marvel.",
+   "hints": [
+    {
+     "text": "Австралийский актёр, 1983 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Мстители»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Тор»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Хемсворт",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Chris_Hemsworth_-_Crime_101.jpg",
+    "author": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg"
+   }
+  },
+  {
+   "id": "cavill",
+   "name": "Генри Кавилл",
+   "photo": "photos/cavill.jpg",
+   "year": 1983,
+   "country": "Великобритания",
+   "tier": 2,
+   "roles": [
+    "Супермен",
+    "Витгенштейн",
+    "Аргайл"
+   ],
+   "fact": "Новый Супермен из киновселенной DC.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1983 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Супермен»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Витгенштейн»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Г Кавилл",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Henry_Cavill_(48417913146)_(cropped).jpg",
+    "author": "Gage Skidmore from Peoria, AZ, United States of America",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Henry_Cavill_(48417913146)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "mcshane",
+   "name": "Ян МакШейн",
+   "photo": "photos/mcshane.jpg",
+   "year": 1942,
+   "country": "Великобритания",
+   "tier": 3,
+   "roles": [
+    "Дед Стрип",
+    "Пиф Паф",
+    "Мёртвая нить"
+   ],
+   "fact": "Роль Рокки в «Мёртвой нити».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1942 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Дед Стрип»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Пиф Паф»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Я МакШейн",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "McShaneTamLinRio311022_(1_of_21)_(52470810951)_(cropped_3×4).jpg",
+    "author": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:McShaneTamLinRio311022_(1_of_21)_(52470810951)_(cropped_3%C3%974).jpg"
+   }
+  },
+  {
+   "id": "quinn",
+   "name": "Энтони Квин",
+   "photo": "photos/quinn.jpg",
+   "year": 1915,
+   "country": "Мексика",
+   "tier": 3,
+   "roles": [
+    "Грек Зорба",
+    "Опасный улов"
+   ],
+   "fact": "«Оскар» за роль в «Греке Зорбе».",
+   "hints": [
+    {
+     "text": "Мексиканский актёр, 1915 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Грек Зорба»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Опасный улов»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Э Квин",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Anthony_Quinn_around_the_1960s.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Anthony_Quinn_around_the_1960s.jpg"
+   }
+  },
+  {
+   "id": "brando",
+   "name": "Марлон Брандо",
+   "photo": "photos/brando.jpg",
+   "year": 1924,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Крёстный отец",
+    "Дикий бульдог",
+    "Элиот"
+   ],
+   "fact": "«Оскар» за роль Вито Корлеоне.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1924 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Крёстный отец»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Дикий бульдог»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Брандо",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Marlon_Brando_publicity_for_One-Eyed_Jacks.png",
+    "author": "None visible/Paramount Pictures",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Marlon_Brando_publicity_for_One-Eyed_Jacks.png"
+   }
+  },
+  {
+   "id": "schwarzenegger",
+   "name": "Арнольд Шварценеггер",
+   "photo": "photos/schwarzenegger.jpg",
+   "year": 1947,
+   "country": "Австралия",
+   "tier": 2,
+   "roles": [
+    "Терминатор",
+    "Коммандо",
+    "Три товарища"
+   ],
+   "fact": "Бывший культурист, ставший звездой боевиков.",
+   "hints": [
+    {
+     "text": "Австралийский актёр, 1947 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Терминатор»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Коммандо»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Шварценеггер",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
+    "author": "Bernhard Holub",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg"
+   }
+  },
+  {
+   "id": "stallone",
+   "name": "Сильвио Столлоне",
+   "photo": "photos/stallone.jpg",
+   "year": 1946,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Рокки",
+    "Рамбо",
+    "Наёмник"
+   ],
+   "fact": "Создал образы Рокки и Рамбо.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1946 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Рокки»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Рамбо»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: С Столлоне",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg",
+    "author": "The White House",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg"
+   }
+  },
+  {
+   "id": "bacon",
+   "name": "Кевин Бейкон",
+   "photo": "photos/bacon.jpg",
+   "year": 1958,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Смерть на шоссе",
+    "Тропический дождь",
+    "Фрида"
+   ],
+   "fact": "Один из самых востребованных актёров в кино и сериалах.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1958 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Смерть на шоссе»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Тропический дождь»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Бейкон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Kevin_Bacon_The_Best_You_Can-55_(cropped).jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kevin_Bacon_The_Best_You_Can-55_(cropped).jpg"
+   }
+  },
+  {
+   "id": "hathaway",
+   "name": "Энн Хэтэвэй",
+   "photo": "photos/hathaway.jpg",
+   "year": 1982,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Дьявол носит Prada",
+    "Алиса в Стране чудес",
+    "Интерстеллар"
+   ],
+   "fact": "«Оскар» номинация за «Дьявола носит Prada».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1982 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Дьявол носит Prada»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Алиса в Стране чудес»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Э Хэтэвэй",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "AnneHathaway-byPhilipRomano-Crop.jpg",
+    "author": "PhilipRomano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg"
+   }
+  },
+  {
+   "id": "swank",
+   "name": "Хилари Суонк",
+   "photo": "photos/swank.jpg",
+   "year": 1974,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Мальчик из Оклахомы",
+    "Милые сердцу",
+    "Точка кипения"
+   ],
+   "fact": "Два «Оскара» за первые роли в кино.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1974 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Мальчик из Оклахомы»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Милые сердцу»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Х Суонк",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg",
+    "author": "Dick Thomas Johnson from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg"
+   }
+  },
+  {
+   "id": "johansson",
+   "name": "Скарлетт Йоханссон",
+   "photo": "photos/johansson.jpg",
+   "year": 1984,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Мстители",
+    "Остров проклятых",
+    "Призрак в машине"
+   ],
+   "fact": "Чёрная Вдова в киновселенной Marvel.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1984 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Мстители»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Остров проклятых»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: С Йоханссон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Scarlett_Johansson-8588.jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg"
+   }
+  },
+  {
+   "id": "winslet",
+   "name": "Кейт Уинслет",
+   "photo": "photos/winslet.jpg",
+   "year": 1975,
+   "country": "Великобритания",
+   "tier": 2,
+   "roles": [
+    "Титаник",
+    "Голодные игры",
+    "Эверест"
+   ],
+   "fact": "«Оскар» за роль в «Титанике».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1975 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Титаник»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Голодные игры»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Уинслет",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "KateWinslet_(cropped).jpg",
+    "author": "Colleen Sturtevant",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KateWinslet_(cropped).jpg"
+   }
+  },
+  {
+   "id": "jackman",
+   "name": "Хью Джекман",
+   "photo": "photos/jackman.jpg",
+   "year": 1968,
+   "country": "Австралия",
+   "tier": 2,
+   "roles": [
+    "Люди Икс",
+    "Великий показ",
+    "Копия"
+   ],
+   "fact": "Волчун из «Людей Икс».",
+   "hints": [
+    {
+     "text": "Австралийский актёр, 1968 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Люди Икс»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Великий показ»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Х Джекман",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg"
+   }
+  },
+  {
+   "id": "spielberg",
+   "name": "Стивен Спилберг",
+   "photo": "photos/spielberg.jpg",
+   "year": 1946,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Индиана Джонс",
+    "Парк Юрского периода",
+    "Список Шиндлера"
+   ],
+   "fact": "Режиссёр, создавший Индиану Джонса и парк Юрского периода.",
+   "hints": [
+    {
+     "text": "Американский режиссёр, 1946 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Индиана Джонс»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Парк Юрского периода»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: С Спилберг",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "MKr25402_Steven_Spielberg_(Berlinale_2023)_(3x4_cropped).jpg",
+    "author": "Martin Kraft",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MKr25402_Steven_Spielberg_(Berlinale_2023)_(3x4_cropped).jpg"
+   }
+  },
+  {
+   "id": "ridley",
+   "name": "Дейзи Ридли",
+   "photo": "photos/ridley.jpg",
+   "year": 1992,
+   "country": "Великобритания",
+   "tier": 3,
+   "roles": [
+    "Звёздные войны",
+    "Физическая формула",
+    "Великая дверь"
+   ],
+   "fact": "Рей в «Звёздных войнах».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1992 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Звёздные войны»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Физическая формула»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Ридли",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Daisy_Ridley_Our_Movie_Guide_2024.png",
+    "author": "Our Movie Guide",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Daisy_Ridley_Our_Movie_Guide_2024.png"
+   }
+  },
+  {
+   "id": "fisher",
+   "name": "Кэрри Фишер",
+   "photo": "photos/fisher.jpg",
+   "year": 1956,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Звёздные войны",
+    "Скрасили",
+    "Брюс Эльфинг"
+   ],
+   "fact": "Принцесса Лея из «Звёздных войн».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1956 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Звёздные войны»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Скрасили»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Фишер",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Carrie_Fisher_2013-a_straightened.jpg",
+    "author": "By Riccardo Ghilardi - Crop of File:Actress Carrie Fisher © Riccardo Ghilardi photographer.jpg, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=55103929",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Carrie_Fisher_2013-a_straightened.jpg"
+   }
+  },
+  {
+   "id": "shahrukh",
+   "name": "Шах Рух-хан",
+   "photo": "photos/shahrukh.jpg",
+   "year": 1965,
+   "country": "Индия",
+   "tier": 3,
+   "roles": [
+    "Дилвале",
+    "Мой Name Is Khan",
+    "Три богатыря"
+   ],
+   "fact": "«Король индийского кино».",
+   "hints": [
+    {
+     "text": "Индийский актёр, 1965 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Дилвале»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Мой Name Is Khan»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Ш Рух•хан",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro.jpg",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro.jpg"
+   }
+  },
+  {
+   "id": "aamir",
+   "name": "Амир Хан",
+   "photo": "photos/aamir.jpg",
+   "year": 1965,
+   "country": "Индия",
+   "tier": 3,
+   "roles": [
+    "Земля",
+    "Три богатыря",
+    "Лакх"
+   ],
+   "fact": "Один из самых влиятельных актёров Болливуда.",
+   "hints": [
+    {
+     "text": "Индийский актёр, 1965 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Земля»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Три богатыря»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Хан",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Aamir_Khan_at_the_success_bash_of_Secret_Superstar.jpg",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aamir_Khan_at_the_success_bash_of_Secret_Superstar.jpg"
+   }
+  },
+  {
+   "id": "chan",
+   "name": "Джеки Чан",
+   "photo": "photos/chan.jpg",
+   "year": 1954,
+   "country": "Гонконг",
+   "tier": 3,
+   "roles": [
+    "Полиция Майка Хита",
+    "Проект А",
+    "Пальма"
+   ],
+   "fact": "Мастер боевых искусств и трюков.",
+   "hints": [
+    {
+     "text": "Гонконгский актёр, 1954 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Полиция Майка Хита»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Проект А»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Чан",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jackie_Chan_(3x4_cropped).jpg",
+    "author": "Segolene Liger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jackie_Chan_(3x4_cropped).jpg"
+   }
+  },
+  {
+   "id": "li-jet",
+   "name": "Джет Ли",
+   "photo": "photos/li-jet.jpg",
+   "year": 1963,
+   "country": "Гонконг",
+   "tier": 3,
+   "roles": [
+    "Один дома",
+    "Кунг-фу Панда",
+    "Однажды в Китае"
+   ],
+   "fact": "Мастер ушу и каскадёр.",
+   "hints": [
+    {
+     "text": "Гонконгский актёр, 1963 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Один дома»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Кунг-фу Панда»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Ли",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jet_Li_2009_(cropped).jpg",
+    "author": "Robert Scoble",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jet_Li_2009_(cropped).jpg"
+   }
+  },
+  {
+   "id": "song",
+   "name": "Сон Кан-хо",
+   "photo": "photos/song.jpg",
+   "year": 1967,
+   "country": "Южная Корея",
+   "tier": 3,
+   "roles": [
+    "Паразиты",
+    "Стычка",
+    "Восемь"
+   ],
+   "fact": "«Оскар» за роль в «Паразитах».",
+   "hints": [
+    {
+     "text": "Южнокорейский актёр, 1967 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Паразиты»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Стычка»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: С Кан•хо",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Song_Gangho_2016.jpg",
+    "author": "Ministry of Information and Broadcasting",
+    "license": "GODL-India",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Song_Gangho_2016.jpg"
+   }
+  },
+  {
+   "id": "byunghun",
+   "name": "Ли Бён-хун",
+   "photo": "photos/byunghun.jpg",
+   "year": 1970,
+   "country": "Южная Корея",
+   "tier": 3,
+   "roles": [
+    "Шомба",
+    "Асада",
+    "Игра"
+   ],
+   "fact": "Звезда «Шомбы» и «Игры».",
+   "hints": [
+    {
+     "text": "Южнокорейский актёр, 1970 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Шомба»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Асада»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Л Бён•хун",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Lee_Byung-hun_2025_Toronto_(cropped).jpg",
+    "author": "Desmond Herzfelder",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lee_Byung-hun_2025_Toronto_(cropped).jpg"
+   }
+  },
+  {
+   "id": "mifune",
+   "name": "Тосиро Мифуне",
+   "photo": "photos/mifune.jpg",
+   "year": 1920,
+   "country": "Япония",
+   "tier": 3,
+   "roles": [
+    "Семь самураев",
+    "Расцвет сакуры",
+    "Сансаро"
+   ],
+   "fact": "Один из величайших актёров мирового кино.",
+   "hints": [
+    {
+     "text": "Японский актёр, 1920 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Семь самураев»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Расцвет сакуры»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Т Мифуне",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Toshiro_Mifune_1954_Scan10003_160913.jpg",
+    "author": "映画世界社 (Eiga Sekai Publications, Inc.)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Toshiro_Mifune_1954_Scan10003_160913.jpg"
+   }
+  },
+  {
+   "id": "watanabe",
+   "name": "Кэндзи Ватанабэ",
+   "photo": "photos/watanabe.jpg",
+   "year": 1959,
+   "country": "Япония",
+   "tier": 3,
+   "roles": [
+    "Последний самурай",
+    "Мемориал",
+    "Большой взрыв"
+   ],
+   "fact": "Часто играл мудрых самураев и наставников.",
+   "hints": [
+    {
+     "text": "Японский актёр, 1959 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Последний самурай»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Мемориал»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Ватанабэ",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Ken_Watanabe_20220615.jpg",
+    "author": "在ロサンゼルス日本国総領事館 Consulate-General of Japan in Los Angeles",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ken_Watanabe_20220615.jpg"
+   }
+  },
+  {
+   "id": "delon-jean",
+   "name": "Жан-Поль Бельмондо",
+   "photo": "photos/delon-jean.jpg",
+   "year": 1933,
+   "country": "Франция",
+   "tier": 2,
+   "roles": [
+    "Груз 200",
+    "Безумный, безумный день",
+    "Альфа"
+   ],
+   "fact": "Главный герой «новой волны» французского кино.",
+   "hints": [
+    {
+     "text": "Французский актёр, 1933 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Груз 200»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Безумный, безумный день»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Ж Бельмондо",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Belmondo_1960.jpg",
+    "author": "Keystone/Hulton Archive",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Belmondo_1960.jpg"
+   }
+  },
+  {
+   "id": "defunes",
+   "name": "Луи де Фюнес",
+   "photo": "photos/defunes.jpg",
+   "year": 1914,
+   "country": "Франция",
+   "tier": 2,
+   "roles": [
+    "Приключения Опера де Фюнеса",
+    "Великий мале",
+    "Грант"
+   ],
+   "fact": "Король французской комедии.",
+   "hints": [
+    {
+     "text": "Французский актёр, 1914 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Приключения Опера де Фюнеса»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Великий мале»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Л Фюнес",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Louis_de_Funès_1970.jpg",
+    "author": "Marisa Rastellini (Mondadori Publisher)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis_de_Fun%C3%A8s_1970.jpg"
+   }
+  },
+  {
+   "id": "dujardin",
+   "name": "Жан Дюжарден",
+   "photo": "photos/dujardin.jpg",
+   "year": 1972,
+   "country": "Франция",
+   "tier": 3,
+   "roles": [
+    "О чём говорят мужчины",
+    "Хороший, плохой, злой",
+    "Астерикс"
+   ],
+   "fact": "«Оскар» за роль в «Хорошем, плохом, злом».",
+   "hints": [
+    {
+     "text": "Французский актёр, 1972 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «О чём говорят мужчины»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Хороший, плохой, злой»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Ж Дюжарден",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Christophe_Lambert_et_Jean_Dujardin_(Cropped).jpg",
+    "author": "Georges Biard",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christophe_Lambert_et_Jean_Dujardin_(Cropped).jpg"
+   }
+  },
+  {
+   "id": "mastroianni",
+   "name": "Марчелло Мастроянни",
+   "photo": "photos/mastroianni.jpg",
+   "year": 1924,
+   "country": "Италия",
+   "tier": 2,
+   "roles": [
+    "Сладкая жизнь",
+    "8½",
+    "Джульетта"
+   ],
+   "fact": "Классик итальянского кино.",
+   "hints": [
+    {
+     "text": "Итальянский актёр, 1924 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Сладкая жизнь»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «8½»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Мастроянни",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Marcello_Mastroianni_02.jpg",
+    "author": "Gorup de Besanez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marcello_Mastroianni_02.jpg"
+   }
+  },
+  {
+   "id": "toto",
+   "name": "Тото",
+   "photo": "photos/toto.jpg",
+   "year": 1898,
+   "country": "Италия",
+   "tier": 3,
+   "roles": [
+    "Золотая пыль",
+    "Мальчишник",
+    "Земля"
+   ],
+   "fact": "Знаменитый итальянский комик, чьё имя стало словом.",
+   "hints": [
+    {
+     "text": "Итальянский комик, 1898 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Золотая пыль»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Мальчишник»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Т•••",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "AntonioDeCurtisFoto.png",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:AntonioDeCurtisFoto.png"
+   }
+  },
+  {
+   "id": "banderas",
+   "name": "Антонио Бандерас",
+   "photo": "photos/banderas.jpg",
+   "year": 1960,
+   "country": "Испания",
+   "tier": 2,
+   "roles": [
+    "Маска",
+    "Звёздные войны",
+    "Больной душой"
+   ],
+   "fact": "Знаток испанского кино и множества сериалов.",
+   "hints": [
+    {
+     "text": "Испанский актёр, 1960 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Маска»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Звёздные войны»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: А Бандерас",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Goyas_2025_-_Antonio_Banderas_(cropped).jpg",
+    "author": "Pedro J Pacheco",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goyas_2025_-_Antonio_Banderas_(cropped).jpg"
+   }
+  },
+  {
+   "id": "bardem",
+   "name": "Хавиер Бардем",
+   "photo": "photos/bardem.jpg",
+   "year": 1969,
+   "country": "Испания",
+   "tier": 2,
+   "roles": [
+    "Море внутри",
+    "Звёздные войны",
+    "Нет страны для злых"
+   ],
+   "fact": "«Оскар» за роль в «Море внутри».",
+   "hints": [
+    {
+     "text": "Испанский актёр, 1969 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Море внутри»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Звёздные войны»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Х Бардем",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Javier_Bardem_-_Bunker_-_TIFF_2026-12.jpg",
+    "author": "Sarran Hamilton",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Javier_Bardem_-_Bunker_-_TIFF_2026-12.jpg"
+   }
+  },
+  {
+   "id": "mikkelsen",
+   "name": "Мадс Миккельсен",
+   "photo": "photos/mikkelsen.jpg",
+   "year": 1965,
+   "country": "Дания",
+   "tier": 2,
+   "roles": [
+    "Казино Рояль",
+    "Доктор Стрэндж",
+    "Ричи"
+   ],
+   "fact": "Играл профессора Мориарти в «Казино Рояль».",
+   "hints": [
+    {
+     "text": "Датский актёр, 1965 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Казино Рояль»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Доктор Стрэндж»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Миккельсен",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Mads_Mikkelsen_at_82nd_Venice_International_Film_Festival_(cropped2).jpg",
+    "author": "LucaFazPhoto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mads_Mikkelsen_at_82nd_Venice_International_Film_Festival_(cropped2).jpg"
+   }
+  },
+  {
+   "id": "vonsydow",
+   "name": "Макс фон Сюдов",
+   "photo": "photos/vonsydow.jpg",
+   "year": 1929,
+   "country": "Швеция",
+   "tier": 3,
+   "roles": [
+    "Игра",
+    "Семь",
+    "Доводчики"
+   ],
+   "fact": "Играл в «Игре» и «Семи».",
+   "hints": [
+    {
+     "text": "Шведский актёр, 1929 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Игра»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Семь»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Сюдов",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Max_von_Sydow_1992.jpg",
+    "author": "LJP assistant",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Max_von_Sydow_1992.jpg"
+   }
+  },
+  {
+   "id": "michael-jordan",
+   "name": "Майкл Джордан",
+   "photo": "photos/michael-jordan.jpg",
+   "year": 1963,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Космический джем",
+    "Опасные игры"
+   ],
+   "fact": "Легенда баскетбола, который сыграл в «Космическом джеме».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1963 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Космический джем»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Опасные игры»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Джордан",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Michael_Jordan_in_2014.jpg",
+    "author": "DOD photo by D. Myles Cullen",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg"
+   }
+  },
+  {
+   "id": "robbie",
+   "name": "Марго Робби",
+   "photo": "photos/robbie.jpg",
+   "year": 1990,
+   "country": "Австралия",
+   "tier": 2,
+   "roles": [
+    "Барби",
+    "Волшебник страны Оз",
+    "Грязные деньги"
+   ],
+   "fact": "Главная роль в фильме «Барби».",
+   "hints": [
+    {
+     "text": "Австралийский актёр, 1990 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Барби»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Волшебник страны Оз»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Робби",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+    "author": "Ondine Goat",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg"
+   }
+  },
+  {
+   "id": "stone",
+   "name": "Шэрон Стоун",
+   "photo": "photos/stone.jpg",
+   "year": 1958,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Основной инстинкт",
+    "Музыкальный ящик",
+    "Альфа"
+   ],
+   "fact": "Сиамский близнец из «Основного инстинкта».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1958 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Основной инстинкт»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Музыкальный ящик»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Ш Стоун",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Sharon_Stone_at_the_2026_Cannes_Film_Festival_(cropped).jpg",
+    "author": "Gabriel Hutchinson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sharon_Stone_at_the_2026_Cannes_Film_Festival_(cropped).jpg"
+   }
+  },
+  {
+   "id": "gandolfini",
+   "name": "Джеймс Гандольфини",
+   "photo": "photos/gandolfini.jpg",
+   "year": 1963,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Семейка",
+    "Сопрано",
+    "В不容жении"
+   ],
+   "fact": "Создал образ Тони Сопрано.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1963 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Семейка»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Сопрано»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Гандольфини",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "James_Gandolfini_@_Toronto_International_Film_Festival_2011.jpg",
+    "author": "gdcgraphics",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:James_Gandolfini_@_Toronto_International_Film_Festival_2011.jpg"
+   }
+  },
+  {
+   "id": "schwimmer",
+   "name": "Дэвид Шуимер",
+   "photo": "photos/schwimmer.jpg",
+   "year": 1966,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Друзья",
+    "Футурама",
+    "Секс в большом городе"
+   ],
+   "fact": "Росс из «Друзей».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1966 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Друзья»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Футурама»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Шуимер",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "DavidSchwimmer10TIFF.jpg",
+    "author": "gdcgraphics",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DavidSchwimmer10TIFF.jpg"
+   }
+  },
+  {
+   "id": "leblanc",
+   "name": "Мэттюи Леблан",
+   "photo": "photos/leblanc.jpg",
+   "year": 1967,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Друзья",
+    "Комедия",
+    "Гайджетер"
+   ],
+   "fact": "Джо Трибби из «Друзей».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1967 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Друзья»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Комедия»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Леблан",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Matt_LeBlanc,_Arqiva_British_Academy_Television_Awards,_2013.jpg",
+    "author": "Richard Goldschmidt , www.piqtured.com",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Matt_LeBlanc,_Arqiva_British_Academy_Television_Awards,_2013.jpg"
+   }
+  },
+  {
+   "id": "perry",
+   "name": "Мэттью Перри",
+   "photo": "photos/perry.jpg",
+   "year": 1969,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Друзья",
+    "Семьянин",
+    "Добрые"
+   ],
+   "fact": "Чендлер Бинг из «Друзей».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1969 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Друзья»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Семьянин»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Перри",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Matthew_Perry_in_support_of_Awareness_on_Drug_Courts_and_Reduced_Substance_Abuse.jpg",
+    "author": "Valerie Jarrett / @vj44 via X (Twitter)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Matthew_Perry_in_support_of_Awareness_on_Drug_Courts_and_Reduced_Substance_Abuse.jpg"
+   }
+  },
+  {
+   "id": "downey",
+   "name": "Роберт Дауни-младший",
+   "photo": "photos/downey.jpg",
+   "year": 1965,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Мстители",
+    "Железный человек",
+    "Оплот зла"
+   ],
+   "fact": "Тони Старк в киновселенной Marvel.",
+   "hints": [
+    {
+     "text": "Американский актёр, 1965 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Мстители»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Железный человек»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Р Дауни•младший",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+    "author": "PhilipRomano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg"
+   }
+  },
+  {
+   "id": "mcgregor",
+   "name": "Иэн Макгрегор",
+   "photo": "photos/mcgregor.jpg",
+   "year": 1971,
+   "country": "Великобритания",
+   "tier": 3,
+   "roles": [
+    "Звёздные войны",
+    "Трастон",
+    "Миссия невыполнима"
+   ],
+   "fact": "Оби-Ван Кеноби в новой трилогии «Звёздных войн».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1971 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Звёздные войны»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Трастон»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: И Макгрегор",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Ewan_McGregor_-_Los_Angeles_Comic_Con_2024.jpg",
+    "author": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ewan_McGregor_-_Los_Angeles_Comic_Con_2024.jpg"
+   }
+  },
+  {
+   "id": "law",
+   "name": "Джуд Лоу",
+   "photo": "photos/law.jpg",
+   "year": 1972,
+   "country": "Великобритания",
+   "tier": 2,
+   "roles": [
+    "Гарри Поттер",
+    "Достойные",
+    "Великий Гэтсби"
+   ],
+   "fact": "Дамблдор в фильмах о Гарри Поттере.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1972 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Гарри Поттер»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Достойные»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Лоу",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jude_Law-7806_(cropped).jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jude_Law-7806_(cropped).jpg"
+   }
+  },
+  {
+   "id": "bale",
+   "name": "Кристиан Бейл",
+   "photo": "photos/bale.jpg",
+   "year": 1974,
+   "country": "Великобритания",
+   "tier": 2,
+   "roles": [
+    "Бэтмен",
+    "Американский психопат",
+    "Дьявол"
+   ],
+   "fact": "«Оскар» за роль в «Американском психопате».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1974 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Бэтмен»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Американский психопат»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Бейл",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Christian_Bale-7837.jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg"
+   }
+  },
+  {
+   "id": "elba",
+   "name": "Идрис Эльба",
+   "photo": "photos/elba.jpg",
+   "year": 1972,
+   "country": "Великобритания",
+   "tier": 2,
+   "roles": [
+    "Рок",
+    "Тихоокеанский рубеж",
+    "Три богатыря"
+   ],
+   "fact": "Ангел Брук в «Роке».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1972 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Рок»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Тихоокеанский рубеж»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: И Эльба",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Idris_Elba_A_House_of_Dynamite-21_(cropped).jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Idris_Elba_A_House_of_Dynamite-21_(cropped).jpg"
+   }
+  },
+  {
+   "id": "fiennes",
+   "name": "Рэйф Файнс",
+   "photo": "photos/fiennes.jpg",
+   "year": 1962,
+   "country": "Великобритания",
+   "tier": 3,
+   "roles": [
+    "Гарри Поттер",
+    "Властелин колец",
+    "Великий Гэтсби"
+   ],
+   "fact": "Волдеморт в фильмах о Гарри Поттере.",
+   "hints": [
+    {
+     "text": "Британский актёр, 1962 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Гарри Поттер»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Властелин колец»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Р Файнс",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "ConclaveBFILFF101024_(16_of_44)_(54062064271)_(cropped).jpg",
+    "author": "Raph_PH",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ConclaveBFILFF101024_(16_of_44)_(54062064271)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "ejiofor",
+   "name": "Чиветел Эхифор",
+   "photo": "photos/ejiofor.jpg",
+   "year": 1977,
+   "country": "Великобритания",
+   "tier": 3,
+   "roles": [
+    "Безумные богатые",
+    "12 лет рабства",
+    "Доктор Стрэндж"
+   ],
+   "fact": "Соломон Норту в «12 годах рабства».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1977 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Безумные богатые»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «12 лет рабства»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Ч Эхифор",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Chiwetel_Ejiofor_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+    "author": "Kevin Payravi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiwetel_Ejiofor_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg"
+   }
+  },
+  {
+   "id": "emilia-clarke",
+   "name": "Эмилия Кларк",
+   "photo": "photos/emilia-clarke.jpg",
+   "year": 1986,
+   "country": "Великобритания",
+   "tier": 3,
+   "roles": [
+    "Игра престолов",
+    "Доктор Стрэндж"
+   ],
+   "fact": "Даная Таргарию в «Игре престолов».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1986 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Игра престолов»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Доктор Стрэндж»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Э Кларк",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Emilia_Clarke_at_the_2023_Harper's_Bazaar_Women_of_the_Year_Awards.jpg",
+    "author": "Vengerb3rg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg"
+   }
+  },
+  {
+   "id": "kit-harington",
+   "name": "Кит Харингтон",
+   "photo": "photos/kit-harington.jpg",
+   "year": 1986,
+   "country": "Великобритания",
+   "tier": 3,
+   "roles": [
+    "Игра престолов",
+    "Эверест"
+   ],
+   "fact": "Джон Сноу в «Игре престолов».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1986 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Игра престолов»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Эверест»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Харингтон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Kit_harrington_by_sachyn_mital_(cropped_2).jpg",
+    "author": "Sachyn",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kit_harrington_by_sachyn_mital_(cropped_2).jpg"
+   }
+  },
+  {
+   "id": "peter-dinklage",
+   "name": "Питер Динклэйдж",
+   "photo": "photos/peter-dinklage.jpg",
+   "year": 1969,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Игра престолов",
+    "Банщик"
+   ],
+   "fact": "Тирион Ланнистер в «Игре престолов».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1969 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Игра престолов»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Банщик»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: П Динклэйдж",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Peter_Dinklage_by_Gage_Skidmore_2.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peter_Dinklage_by_Gage_Skidmore_2.jpg"
+   }
+  },
+  {
+   "id": "lena-headey",
+   "name": "Лена Хидей",
+   "photo": "photos/lena-headey.jpg",
+   "year": 1973,
+   "country": "Великобритания",
+   "tier": 3,
+   "roles": [
+    "Игра престолов",
+    "Территория"
+   ],
+   "fact": "Сирсея Ланнистер в «Игре престолов».",
+   "hints": [
+    {
+     "text": "Британский актёр, 1973 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Игра престолов»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Территория»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Л Хидей",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Lena_Headey_by_Gage_Skidmore_2.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lena_Headey_by_Gage_Skidmore_2.jpg"
+   }
+  },
+  {
+   "id": "bryan-cranston",
+   "name": "Брайан Крэнстон",
+   "photo": "photos/bryan-cranston.jpg",
+   "year": 1956,
+   "country": "США",
+   "tier": 2,
+   "roles": [
+    "Во все тяжкие",
+    "Трастон",
+    "Опасные игры"
+   ],
+   "fact": "Уолтер Уайт в сериале «Во все тяжкие».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1956 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Во все тяжкие»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Трастон»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Б Крэнстон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "BryanCranston-byPhilipRomano_(cropped).jpg",
+    "author": "PhilipRomano",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BryanCranston-byPhilipRomano_(cropped).jpg"
+   }
+  },
+  {
+   "id": "jonah-hill",
+   "name": "Дона Хилл",
+   "photo": "photos/jonah-hill.jpg",
+   "year": 1983,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Во все тяжкие",
+    "Мальчишник",
+    "Супер перцы"
+   ],
+   "fact": "Джесси Пинкман в «Во все тяжких».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1983 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Во все тяжкие»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Мальчишник»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Хилл",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jonah_Hill-4939_(cropped)_(cropped).jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jonah_Hill-4939_(cropped)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "rhea-seehorn",
+   "name": "Рея Сиhorn",
+   "photo": "photos/rhea-seehorn.jpg",
+   "year": 1973,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Во все тяжкие",
+    "Бруклин-9-9"
+   ],
+   "fact": "Сюзанна Дилэй в «Во все тяжких».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1973 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Во все тяжкие»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Бруклин-9-9»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Р Сиhorn",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Rhea_Seehorn_at_53rd_Saturn_Awards_2026-03.jpg",
+    "author": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rhea_Seehorn_at_53rd_Saturn_Awards_2026-03.jpg"
+   }
+  },
+  {
+   "id": "bj-novak",
+   "name": "Б. Дж. Новак",
+   "photo": "photos/bj-novak.jpg",
+   "year": 1979,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Офис",
+    "Во все тяжкие",
+    "Голливуд"
+   ],
+   "fact": "Раймонд в «Офисе».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1979 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Офис»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Во все тяжкие»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Б Новак",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "BJNovak-byPhilipRomano.jpg",
+    "author": "PhilipRomanoPhoto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BJNovak-byPhilipRomano.jpg"
+   }
+  },
+  {
+   "id": "craig-robinson",
+   "name": "Крейг Робинсон",
+   "photo": "photos/craig-robinson.jpg",
+   "year": 1971,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Офис",
+    "Бруклин-9-9"
+   ],
+   "fact": "Даррил в «Офисе».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1971 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Офис»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Бруклин-9-9»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: К Робинсон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Craig_Robinson_by_Gage_Skidmore.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Craig_Robinson_by_Gage_Skidmore.jpg"
+   }
+  },
+  {
+   "id": "nick-offerman",
+   "name": "Ник Офферман",
+   "photo": "photos/nick-offerman.jpg",
+   "year": 1970,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Офис",
+    "Готовится на Запад"
+   ],
+   "fact": "Джакс в «Офисе».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1970 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Офис»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Готовится на Запад»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Н Офферман",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Nick_Offerman_2022_National_Book_Festival_(52342575962)_(cropped).jpg",
+    "author": "Library of Congress Life",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Nick_Offerman_2022_National_Book_Festival_(52342575962)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "rainn-wilson",
+   "name": "Рейнн Уилсон",
+   "photo": "photos/rainn-wilson.jpg",
+   "year": 1966,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Офис",
+    "Аванпост"
+   ],
+   "fact": "Дуэйн Скотт из «Офиса».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1966 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Офис»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Аванпост»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Р Уилсон",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Rainn_Wilson_at_Los_Angeles_Comic_Con_2026-4_(3x4_Cropped).jpg",
+    "author": "Kevin Paul",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rainn_Wilson_at_Los_Angeles_Comic_Con_2026-4_(3x4_Cropped).jpg"
+   }
+  },
+  {
+   "id": "amy-poehler",
+   "name": "Эми Пёлер",
+   "photo": "photos/amy-poehler.jpg",
+   "year": 1971,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Субботний вечер",
+    "Парк",
+    "Стартап"
+   ],
+   "fact": "Эндрю в «Парке».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1971 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Субботний вечер»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Парк»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Э Пёлер",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Amy_Poehler_(53671989427)_cropped.jpg",
+    "author": "Gage Skidmore from Surprise, AZ, United States of America",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amy_Poehler_(53671989427)_cropped.jpg"
+   }
+  },
+  {
+   "id": "tina-fey",
+   "name": "Тина Фей",
+   "photo": "photos/tina-fey.jpg",
+   "year": 1970,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Субботний вечер",
+    "30 Рок"
+   ],
+   "fact": "Автор и ведущая «Субботнего вечера».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1970 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Субботний вечер»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «30 Рок»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Т Фей",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "TinaFey-byPhilipRomano2.jpg",
+    "author": "PhilipRomanoPhoto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TinaFey-byPhilipRomano2.jpg"
+   }
+  },
+  {
+   "id": "andrew-scott",
+   "name": "Эндрю Скотт",
+   "photo": "photos/andrew-scott.jpg",
+   "year": 1976,
+   "country": "Ирландия",
+   "tier": 3,
+   "roles": [
+    "Доводчики",
+    "Шерлок",
+    "Финиш Фермер"
+   ],
+   "fact": "«Финиш Фермер» сделал его звездой интернета.",
+   "hints": [
+    {
+     "text": "Ирландский актёр, 1976 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Доводчики»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Шерлок»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Э Скотт",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Andrew_Scott,_BlueMoonBFILFF161025-72_(54875258361)_(cropped).jpg",
+    "author": "Raph_PH",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Andrew_Scott,_BlueMoonBFILFF161025-72_(54875258361)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "michael-fassbender",
+   "name": "Михаэль Фассбендер",
+   "photo": "photos/michael-fassbender.jpg",
+   "year": 1977,
+   "country": "Германия",
+   "tier": 3,
+   "roles": [
+    "Стычка",
+    "Шерлок",
+    "Чужой: скрежет"
+   ],
+   "fact": "Магнус в «Стычке».",
+   "hints": [
+    {
+     "text": "Немецкий актёр, 1977 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Стычка»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Шерлок»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: М Фассбендер",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Michael_Fassbender_at_the_2026_Cannes_Film_Festival_02_(cropped).jpg",
+    "author": "Gabriel Hutchinson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Michael_Fassbender_at_the_2026_Cannes_Film_Festival_02_(cropped).jpg"
+   }
+  },
+  {
+   "id": "jeremy-strong",
+   "name": "Джереми Стронг",
+   "photo": "photos/jeremy-strong.jpg",
+   "year": 1975,
+   "country": "США",
+   "tier": 3,
+   "roles": [
+    "Во все тяжкие",
+    "Наследники",
+    "Супер перцы"
+   ],
+   "fact": "Ким Уокер в «Во все тяжких».",
+   "hints": [
+    {
+     "text": "Американский актёр, 1975 год рождения",
+     "cost": 20
+    },
+    {
+     "text": "Известен по роли в «Во все тяжкие»",
+     "cost": 30
+    },
+    {
+     "text": "Также известен по роли в «Наследники»",
+     "cost": 50
+    },
+    {
+     "text": "Имя: Д Стронг",
+     "cost": 70
+    }
+   ],
+   "credit": {
+    "file": "Jeremy_Strong_Springsteen-48.jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeremy_Strong_Springsteen-48.jpg"
+   }
+  }
+ ]
+}
